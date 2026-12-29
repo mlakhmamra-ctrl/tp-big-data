@@ -1,0 +1,220 @@
+=== RAPPORT HDFS ===
+Sun Nov 15 02:35:49 UTC 2026
+
+--- dfsadmin -report ---
+Configured Capacity: 5405505884160 (4.92 TB)
+Present Capacity: 4738762477638 (4.31 TB)
+DFS Remaining: 4738762186752 (4.31 TB)
+DFS Used: 290886 (284.07 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (5):
+
+Name: 192.168.0.2:9866 (hadoop-datanode2-1.hadoop_default)
+Hostname: datanode2
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 53248 (52 KB)
+Non DFS Used: 78356336640 (72.98 GB)
+DFS Remaining: 947752431616 (882.66 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 87.67%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sun Nov 15 02:35:49 UTC 2026
+Last Block Report: Sun Nov 15 02:19:10 UTC 2026
+Num of Blocks: 2
+
+
+Name: 192.168.0.3:9866 (hadoop-datanode3-1.hadoop_default)
+Hostname: datanode3
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 61440 (60 KB)
+Non DFS Used: 78356328448 (72.98 GB)
+DFS Remaining: 947752431616 (882.66 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 87.67%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sun Nov 15 02:35:49 UTC 2026
+Last Block Report: Sun Nov 15 02:19:10 UTC 2026
+Num of Blocks: 3
+
+
+Name: 192.168.0.4:9866 (hadoop-datanode4-1.hadoop_default)
+Hostname: datanode4
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 61440 (60 KB)
+Non DFS Used: 78356328448 (72.98 GB)
+DFS Remaining: 947752431616 (882.66 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 87.67%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sun Nov 15 02:35:49 UTC 2026
+Last Block Report: Sun Nov 15 02:19:10 UTC 2026
+Num of Blocks: 3
+
+
+Name: 192.168.0.5:9866 (hadoop-datanode5-1.hadoop_default)
+Hostname: datanode5
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 61440 (60 KB)
+Non DFS Used: 78356299776 (72.97 GB)
+DFS Remaining: 947752460288 (882.66 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 87.67%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sun Nov 15 02:35:47 UTC 2026
+Last Block Report: Sun Nov 15 02:34:56 UTC 2026
+Num of Blocks: 3
+
+
+Name: 192.168.0.8:9866 (hadoop-datanode1-1.hadoop_default)
+Hostname: datanode1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 53318 (52.07 KB)
+Non DFS Used: 78356336570 (72.98 GB)
+DFS Remaining: 947752431616 (882.66 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 87.67%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Sun Nov 15 02:35:49 UTC 2026
+Last Block Report: Sun Nov 15 02:19:10 UTC 2026
+Num of Blocks: 3
+
+
+
+--- fsck /datalake ---
+Connecting to namenode via http://namenode:9870/fsck?ugi=hadoop&files=1&blocks=1&locations=1&path=%2Fdatalake
+FSCK started by hadoop (auth:SIMPLE) from /192.168.0.9 for path /datalake at Sun Nov 15 02:35:51 UTC 2026
+
+/datalake <dir>
+/datalake/archive <dir>
+/datalake/prive <dir>
+/datalake/prive/secret <dir>
+/datalake/processed <dir>
+/datalake/quota <dir>
+/datalake/quota/f1 0 bytes, replicated: replication=3, 0 block(s):  OK
+
+/datalake/quota/f2 0 bytes, replicated: replication=3, 0 block(s):  OK
+
+/datalake/quota/f3 0 bytes, replicated: replication=3, 0 block(s):  OK
+
+/datalake/raw <dir>
+/datalake/raw/clients.csv 63 bytes, replicated: replication=5, 1 block(s):  OK
+0. BP-2063035097-192.168.0.9-1794709002321:blk_1073741826_1002 len=63 Live_repl=5  [DatanodeInfoWithStorage[192.168.0.4:9866,DS-c9d9ae37-0c4f-4b3d-b2eb-6c5014cc226c,DISK], DatanodeInfoWithStorage[192.168.0.5:9866,DS-7aa4a299-19cb-4dfa-a484-9f1762cdd711,DISK], DatanodeInfoWithStorage[192.168.0.2:9866,DS-de8e4738-a12c-4efe-ac91-1a9a0cd4f50f,DISK], DatanodeInfoWithStorage[192.168.0.3:9866,DS-265ebce1-5717-4f1c-b953-3ad4d1fb189e,DISK], DatanodeInfoWithStorage[192.168.0.8:9866,DS-634bf4b7-fb0d-4c4b-bfa1-2191df207b89,DISK]]
+
+/datalake/raw/produits.csv 56 bytes, replicated: replication=3, 1 block(s):  OK
+0. BP-2063035097-192.168.0.9-1794709002321:blk_1073741827_1003 len=56 Live_repl=3  [DatanodeInfoWithStorage[192.168.0.4:9866,DS-c9d9ae37-0c4f-4b3d-b2eb-6c5014cc226c,DISK], DatanodeInfoWithStorage[192.168.0.5:9866,DS-7aa4a299-19cb-4dfa-a484-9f1762cdd711,DISK], DatanodeInfoWithStorage[192.168.0.8:9866,DS-634bf4b7-fb0d-4c4b-bfa1-2191df207b89,DISK]]
+
+/datalake/raw/ventes.csv 59 bytes, replicated: replication=3, 1 block(s):  OK
+0. BP-2063035097-192.168.0.9-1794709002321:blk_1073741828_1004 len=59 Live_repl=3  [DatanodeInfoWithStorage[192.168.0.8:9866,DS-634bf4b7-fb0d-4c4b-bfa1-2191df207b89,DISK], DatanodeInfoWithStorage[192.168.0.2:9866,DS-de8e4738-a12c-4efe-ac91-1a9a0cd4f50f,DISK], DatanodeInfoWithStorage[192.168.0.3:9866,DS-265ebce1-5717-4f1c-b953-3ad4d1fb189e,DISK]]
+
+/datalake/test_safemode <dir>
+
+Status: HEALTHY
+ Number of data-nodes:	5
+ Number of racks:		1
+ Total dirs:			8
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	178 B
+ Total files:	6
+ Total blocks (validated):	3 (avg. block size 59 B)
+ Minimally replicated blocks:	3 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	3
+ Average block replication:	3.6666667
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Sun Nov 15 02:35:51 UTC 2026 in 2 milliseconds
+
+
+The filesystem under path '/datalake' is HEALTHY
+
+--- Arborescence ---
+drwxr-xr-x   - hadoop supergroup          0 2026-11-15 02:30 /datalake
+drwxr-xr-x   - hadoop supergroup          0 2026-11-15 02:23 /datalake/archive
+drwx------   - alice  supergroup          0 2026-11-15 02:26 /datalake/prive
+drwxr-xr-x   - alice  supergroup          0 2026-11-15 02:26 /datalake/prive/secret
+drwxr-xr-x   - hadoop supergroup          0 2026-11-15 02:23 /datalake/processed
+drwxr-xr-x   - hadoop supergroup          0 2026-11-15 02:28 /datalake/quota
+-rw-r--r--   3 hadoop supergroup          0 2026-11-15 02:28 /datalake/quota/f1
+-rw-r--r--   3 hadoop supergroup          0 2026-11-15 02:28 /datalake/quota/f2
+-rw-r--r--   3 hadoop supergroup          0 2026-11-15 02:28 /datalake/quota/f3
+drwxr-xr-x   - hadoop supergroup          0 2026-11-15 02:29 /datalake/raw
+-rw-r--r--   5 hadoop supergroup         63 2026-11-15 02:23 /datalake/raw/clients.csv
+-rw-r--r--   3 hadoop supergroup         56 2026-11-15 02:23 /datalake/raw/produits.csv
+-rw-r--r--   3 hadoop supergroup         59 2026-11-15 02:29 /datalake/raw/ventes.csv
+drwxr-xr-x   - hadoop supergroup          0 2026-11-15 02:30 /datalake/test_safemode
+
+--- Quotas ---
+           4               0            none             inf            1            3                  0 /datalake/quota
+
+--- Espace ---
+Filesystem        Size     Used  Available  Use%
+hdfs://namenode  4.9 T  284.1 K      4.3 T    0%
+237  837  /datalake
+
+--- SafeMode ---
+Safe mode is OFF
